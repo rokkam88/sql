@@ -1,0 +1,15 @@
+the most commonly used object in any project in any programming language is string only 
+..hence we should aware completely information about the string dt
+ what is string:
+ any sequence characters are enclosed with the either single or double or triple quotes 
+ s='sai'
+ m="sai"
+ accessing characters by using slice operators:
+ ----------------------------------------------
+ syn:
+ s[begin index:end index:step]
+ begin index:from where we have to have consider the slice (substr)
+ end index: we have to terminate the slice (substring ) at end index -1
+ step: increment value
+ -> step neither positive or negative 
+->  

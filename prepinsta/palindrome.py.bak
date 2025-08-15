@@ -1,0 +1,17 @@
+def reverse(num):
+	oum = 0
+while (num > 0):
+		remainder= num%10
+		oum = (oum*10)+ remainder
+		num = num//10
+return oum
+num = int(input("enter a number:"))
+reversed_num=reverse(num)
+if num == reversed_num:
+	print("given number is palindrome")
+else:
+	print("the given number is not a palindrome")
+
+
+
+

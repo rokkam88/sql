@@ -1,0 +1,15 @@
+<div class="modal" *ngif="isshow">
+  <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Expedita, eos adipisci est reprehenderit ea quia omnis laboriosam repellat totam obcaecati fugiat ex perferendis asperiores minus enim, quos deleniti quaerat repellendus!</p>
+</div>
+<button (click)="fun()">click me to show</button>
+<div *ngif="isadmin then chitti else bujji">
+  
+</div>
+
+<ng-template #chitti>
+  <h1>welcome to admin</h1>
+</ng-template>
+
+<ng-template #bujji>
+  <h1>welcome to students</h1>
+</ng-template>
